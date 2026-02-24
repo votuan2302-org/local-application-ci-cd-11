@@ -1,0 +1,28 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: local-application-ci-cd-11
+  description: local-application-ci-cd-11
+  annotations:
+    # GitHub integration - để hiển thị CI/CD status
+    github.com/project-slug: votuan2302-org/local-application-ci-cd-11
+    argocd/app-name: local-application-ci-cd-11
+    # Backstage annotations
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/runbook-url: /docs/default/component/local-application-ci-cd-11/runbook
+    pagerduty.com/service-id: PRCQC9X
+  tags:
+    - nodejs
+    - cicd
+  links:
+    - url: https://github.com/votuan2302-org/local-application-ci-cd-11
+      title: GitHub Repository
+      icon: github
+    - url: https://github.com/votuan2302-org/local-application-ci-cd-11/actions
+      title: CI/CD Pipeline
+      icon: dashboard
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/admins
+
